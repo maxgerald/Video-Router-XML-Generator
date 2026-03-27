@@ -1,0 +1,80 @@
+Input, 1, 1 - TCG ATEM - MV1
+Input, 2, 2 - TCG ATEM - MV2
+Input, 3, 3 - TCG ATEM - MV3
+Input, 4, 4 - TCG ATEM - MV4
+Input, 5, 5 - TCG PGM W/AUDIO
+Input, 6, 6 - TCG XP A - PVW
+Input, 7, 7 - TCG XP B - KEY1 SDI1
+Input, 8, 8 - TCG XP B - FILL1 SDI2
+Input, 9, 9 - TCG XP C - KEY2 SDI1
+Input, 10, 10 - TCG XP C - FILL2 SDI2
+Input, 11, 11 - TCG MITTI KEY - USTUDIO SDI OUT2
+Input, 12, 12 - TCG MITTI FILL - USTUDIO SDI OUT1
+Input, 13, 13 - TCG CCU CAM 47
+Input, 14, 14 - TCG ATEM - TCG JUDGE
+Input, 15, 15 - CAM 47 - TCG PRIZE CAM 1
+Input, 16, 16 - CAM 48 - TCG PRIZE CAM 2
+Input, 17, 17 - PRIZE CAM 4UP
+Input, 18, 18 -
+Input, 19, 19 - TCG JUDGE - REPLAY RED
+Input, 20, 20 -
+Input, 21, 21 - UNUSED - <3
+Input, 22, 22 - UNUSED - <3
+Input, 23, 23 - UNUSED - <3
+Input, 24, 24 - UNUSED - <3
+Input, 25, 25 - UNUSED - <3
+Input, 26, 26 - UNUSED - <3
+Input, 27, 27 - UNUSED - <3
+Input, 28, 28 - UNUSED - <3
+Input, 29, 29 - UNUSED - <3
+Input, 30, 30 - UNUSED - <3
+Input, 31, 31 - UNUSED - <3
+Input, 32, 32 - UNUSED - <3
+Input, 33, 33 - UNUSED - <3
+Input, 34, 34 - UNUSED - <3
+Input, 35, 35 - UNUSED - <3
+Input, 36, 36 - UNUSED - <3
+Input, 37, 37 - UNUSED - <3
+Input, 38, 38 - UNUSED - <3
+Input, 39, 39 - UNUSED - <3
+Input, 40, 40 - UNUSED - O======3
+Output, 1, 1 - TCG - DIRECTOR MONITOR 1
+Output, 2, 2 - TCG - DIRECTOR MONITOR 2
+Output, 3, 3 - TCG - DIRECTOR MONITOR 3
+Output, 4, 4 - TCG - REPLAY MONITOR 2
+Output, 5, 5 - UNUSED - <3
+Output, 6, 6 - UNUSED - <3
+Output, 7, 7 - TCG - OFF STAGE JUDGE MONITOR
+Output, 8, 8 - TCG - CASTER MONITOR 2
+Output, 9, 9 - TCG - STAGE JUDGE MONITOR
+Output, 10, 10 - TCG - A1 MONITOR 1
+Output, 11, 11 - TCG ATEM - INPUT 15
+Output, 12, 12 - TCG ATEM - INPUT 16
+Output, 13, 13 - VH288X - INPUT 25
+Output, 14, 14 - VH288X - INPUT 26
+Output, 15, 15 - TCG ATEM - INPUT 31
+Output, 16, 16 - TCG ATEM - INPUT 32
+Output, 17, 17 - CAM 47 - TCG PRIZE CAM 1 - CCU IN
+Output, 18, 18 - CAM 47 - TCG PRIZE CAM 2 - CCU IN
+Output, 19, 19 - TCG ATEM - INPUT 33
+Output, 20, 20 - TCG ATEM - INPUT 34
+Output, 21, 21 - TCG ATEM - INPUT 9
+Output, 22, 22 - TCG ATEM - INPUT 10
+Output, 23, 23 - TCG ATEM - INPUT 11
+Output, 24, 24 - TCG ATEM - INPUT 12
+Output, 25, 25 - DMON QUAD - INPUT 1
+Output, 26, 26 - DMON QUAD - INPUT 2
+Output, 27, 27 - DMON QUAD - INPUT 3
+Output, 28, 28 - VH288X - INPUT 31
+Output, 29, 29 - TCG+ MONITOR 4
+Output, 30, 30 - TCG+ MONITOR 2
+Output, 31, 31 - TCG - REPLAY MONITOR 1
+Output, 32, 32 - VH288X - INPUT 32
+Output, 33, 33 - TCG - TD MONITOR 1
+Output, 34, 34 - TCG - TD MONITOR 2
+Output, 35, 35 - UNUSED - <3
+Output, 36, 36 - UNUSED - <3
+Output, 37, 37 - UNUSED - <3
+Output, 38, 38 - UNUSED - <3
+Output, 39, 39 - UNUSED - <3
+Output, 40, 40 - 8--------------------------------D

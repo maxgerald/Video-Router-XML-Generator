@@ -1,0 +1,21 @@
+input,label,output,label,source
+1,Camera 1,1,ATEM Input 1,Camera 1
+2,Camera 2,2,ATEM Input 2,Camera 2
+3,Camera 2,3,ATEM Input 3,Camera 2
+4,GFX Fill,4,ATEM Input 4,GFX Fill
+5,GFX Key,5,ATEM Input 5,GFX Key
+6,Replay,6,ATEM Input 6,Replay
+7,Powerpoint,7,ATEM Input 7,Powerpoint
+8,,8,,
+9,,9,,
+10,,10,,
+11,,11,,
+12,,12,Media Room,Program
+13,,13,,
+14,,14,,
+15,,15,,
+16,,16,,
+17,Aux 1,17,Talent Conf,Program
+18,Aux 2,18,Green Room,Program
+19,Preview,19,Producer Mon,Aux 1
+20,Program,20,Projector,Aux 2

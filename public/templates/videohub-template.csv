@@ -1,0 +1,4 @@
+Input Labels,Output Labels,Signal/Route
+Camera 1,PGM,1 → 1
+Graphics,PVW,2 → 2
+Recorder,Stream,3 → 3

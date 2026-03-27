@@ -1,0 +1,31 @@
+# Security Configuration for Videohub XML Builder
+
+## File Upload Security
+- Maximum file size: 10MB
+- Allowed file types: .csv, .xlsx
+- File content validation required
+- No executable files allowed
+
+## Input Validation
+- All user inputs must be validated with Zod schemas
+- File uploads must be sanitized
+- URL imports must be validated for allowed domains
+- XML output must be properly escaped
+
+## API Security
+- Rate limiting implemented
+- Request size limits enforced
+- CORS properly configured
+- No sensitive data in URLs
+
+## Dependencies
+- Regular security audits required
+- Pin dependency versions
+- Use package-lock.json for reproducible builds
+- Monitor for security advisories
+
+## Environment Security
+- No secrets in code
+- Environment variables properly configured
+- Production builds optimized
+- Source maps disabled in production

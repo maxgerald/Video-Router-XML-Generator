@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VideohubConfig model="Smart Videohub 12x12" majorVersion="1" minorVersion="0">
+  <Buttons>
+    <Button icon="Number" videoIndex="0" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="1" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="2" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="3" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="4" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="5" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="6" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="7" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="8" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="9" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="10" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="11" videoType="Input" type="Source"/>
+    <Button icon="Number" videoIndex="0" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="1" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="2" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="3" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="4" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="5" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="6" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="7" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="8" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="9" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="10" videoType="Output" type="Destination"/>
+    <Button icon="Number" videoIndex="11" videoType="Output" type="Destination"/>
+  </Buttons>
+  <Routing>
+    <Route source="0" destination="4"/>
+    <Route source="1" destination="5"/>
+    <Route source="2" destination="6"/>
+    <Route source="3" destination="7"/>
+    <Route source="4" destination="8"/>
+    <Route source="5" destination="9"/>
+    <Route source="6" destination="10"/>
+    <Route source="7" destination="11"/>
+  </Routing>
+  <Meta>
+    <GeneratedBy>Videohub XML Builder</GeneratedBy>
+    <GeneratedAt>2024-01-15T10:30:00.000Z</GeneratedAt>
+    <RouteCount>8</RouteCount>
+    <ModelKey>smart-12x12</ModelKey>
+  </Meta>
+</VideohubConfig>

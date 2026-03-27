@@ -1,0 +1,240 @@
+Input, 1, 01 - TCG PGM W/AUDIO
+Input, 2, 02 - VG PGM W/AUDIO
+Input, 3, 03 - GO PGM W/AUDIO
+Input, 4, 04 - TCG DELAYED PGM
+Input, 5, 05 - VG DELAYED PGM
+Input, 6, 06 - GO DELAYED PGM
+Input, 7, 07 - CAM 23 - GO STAGE WIDE
+Input, 8, 08 - CAM 33 - VG STAGE WIDE
+Input, 9, 09 - CAM 43 - TCG STAGE WIDE
+Input, 10, 10 - CAM 10 - ANALYST LOUNGE LEFT
+Input, 11, 11 - CAM 11 - ANALYST LOUNGE CENTER
+Input, 12, 12 - CAM 12 - ANALYST LOUNGE RIGHT
+Input, 13, 13 - CAM 13 - GOD CAMERA
+Input, 14, 14 - CAM 14 - ROAM CAMERA 1
+Input, 15, 15 - 
+Input, 16, 16 - 
+Input, 17, 17 - 
+Input, 18, 18 - 
+Input, 19, 19 - 
+Input, 20, 20 - 
+Input, 21, 21 - 
+Input, 22, 22 - 
+Input, 23, 23 - 
+Input, 24, 24 - 
+Input, 25, 25 - 
+Input, 26, 26 - 
+Input, 27, 27 - 
+Input, 28, 28 - 
+Input, 29, 29 - 
+Input, 30, 30 - GO UNIT MANAGER ROUTABLE FEED
+Input, 31, 31 - VGC UNIT MANAGER ROUTABLE FEED
+Input, 32, 32 - 
+Input, 33, 33 - 
+Input, 34, 34 - 
+Input, 35, 35 - 
+Input, 36, 36 - 
+Input, 37, 37 - 
+Input, 38, 38 - 
+Input, 39, 39 - 
+Input, 40, 40 - 
+Input, 41, 41 - 
+Input, 42, 42 - 
+Input, 43, 43 - 
+Input, 44, 44 - 
+Input, 45, 45 - 
+Input, 46, 46 - 
+Input, 47, 47 - 
+Input, 48, 48 - 
+Input, 49, 49 - 
+Input, 50, 50 - 
+Input, 51, 51 - 
+Input, 52, 52 - 
+Input, 53, 53 - 
+Input, 54, 54 - 
+Input, 55, 55 - 
+Input, 56, 56 - 
+Input, 57, 57 - 
+Input, 58, 58 - 
+Input, 59, 59 - 
+Input, 60, 60 - 
+Input, 61, 61 - 
+Input, 62, 62 - 
+Input, 63, 63 - 
+Input, 64, 64 - 
+Input, 65, 65 - 
+Input, 66, 66 - 
+Input, 67, 67 - 
+Input, 68, 68 - 
+Input, 69, 69 - 
+Input, 70, 70 - 
+Input, 71, 71 - 
+Input, 72, 72 - 
+Input, 73, 73 - 
+Input, 74, 74 - 
+Input, 75, 75 - 
+Input, 76, 76 - 
+Input, 77, 77 - 
+Input, 78, 78 - 
+Input, 79, 79 - 
+Input, 80, 80 - 
+Input, 81, 81 - 
+Input, 82, 82 - 
+Input, 83, 83 - 
+Input, 84, 84 - 
+Input, 85, 85 - 
+Input, 86, 86 - 
+Input, 87, 87 - 
+Input, 88, 88 - 
+Input, 89, 89 - 
+Input, 90, 90 - 
+Input, 91, 91 - 
+Input, 92, 92 - 
+Input, 93, 93 - 
+Input, 94, 94 - 
+Input, 95, 95 - 
+Input, 96, 96 - 
+Input, 97, 97 - 
+Input, 98, 98 - 
+Input, 99, 99 - 
+Input, 100, 100 - 
+Input, 101, 101 - 
+Input, 102, 102 - 
+Input, 103, 103 - 
+Input, 104, 104 - 
+Input, 105, 105 - 
+Input, 106, 106 - 
+Input, 107, 107 - 
+Input, 108, 108 - 
+Input, 109, 109 - 
+Input, 110, 110 - 
+Input, 111, 111 - 
+Input, 112, 112 - 
+Input, 113, 113 - 
+Input, 114, 114 - 
+Input, 115, 115 - 
+Input, 116, 116 - 
+Input, 117, 117 - TCG PGM W/MULTICHANNEL AUD
+Input, 118, 118 - VG PGM W/MULTICHANNEL AUD
+Input, 119, 119 - GO PGM W/MULTICHANNEL AUD
+Input, 120, 120 - ENG FS4
+Output, 1, 01 - TCG PRIMARY ENCODER - SDI INPUT 1
+Output, 2, 02 - VG PRIMARY ENCODER - SDI INPUT 1
+Output, 3, 03 - GO PRIMARY ENCODER - SDI INPUT 1
+Output, 4, 04 - TCG BACKUP ENCODER - SDI INPUT 1
+Output, 5, 05 - VG BACKUP ENCODER - SDI INPUT 1
+Output, 6, 06 - GO BACKUP ENCODER - SDI INPUT 1
+Output, 7, 07 - TCG ATEM - INPUT 29
+Output, 8, 08 - TCG ATEM - INPUT 30
+Output, 9, 09 - TCG ATEM - INPUT 10
+Output, 10, 10 - TCG ATEM - INPUT 11
+Output, 11, 11 - TCG ATEM - INPUT 12
+Output, 12, 12 - TCG ATEM - INPUT 13
+Output, 13, 13 - TCG ATEM - INPUT 14
+Output, 14, 14 - TCG ATEM - INPUT 26
+Output, 15, 15 - VG ATEM - INPUT 10
+Output, 16, 16 - VG ATEM - INPUT 11
+Output, 17, 17 - VG ATEM - INPUT 12
+Output, 18, 18 - VG ATEM - INPUT 13
+Output, 19, 19 - VG ATEM - INPUT 14
+Output, 20, 20 - VG ATEM - INPUT 22
+Output, 21, 21 - VG ATEM - INPUT 23
+Output, 22, 22 - VG ATEM - INPUT 24
+Output, 23, 23 - GO ATEM - INPUT 9
+Output, 24, 24 - GO ATEM - INPUT 10
+Output, 25, 25 - GO ATEM - INPUT 11
+Output, 26, 26 - GO ATEM - INPUT 12
+Output, 27, 27 - GO ATEM - INPUT 13
+Output, 28, 28 - GO ATEM - INPUT 22
+Output, 29, 29 - GO ATEM - INPUT 23
+Output, 30, 30 - GO 40X - INPUT 10
+Output, 31, 31 - VG 40X - INPUT 6
+Output, 32, 32 - 
+Output, 33, 33 - 
+Output, 34, 34 - 
+Output, 35, 35 - 
+Output, 36, 36 - 
+Output, 37, 37 - 
+Output, 38, 38 - 
+Output, 39, 39 - 
+Output, 40, 40 - 
+Output, 41, 41 - 
+Output, 42, 42 - 
+Output, 43, 43 - 
+Output, 44, 44 - 
+Output, 45, 45 - 
+Output, 46, 46 - 
+Output, 47, 47 - 
+Output, 48, 48 - 
+Output, 49, 49 - PRODUCER ATEM - INPUT 1
+Output, 50, 50 - PRODUCER ATEM - INPUT 2
+Output, 51, 51 - PRODUCER ATEM - INPUT 3
+Output, 52, 52 - PRODUCER ATEM - INPUT 4
+Output, 53, 53 - PRODUCER ATEM - INPUT 5
+Output, 54, 54 - PRODUCER ATEM - INPUT 6
+Output, 55, 55 - PRODUCER ATEM - INPUT 7
+Output, 56, 56 - PRODUCER ATEM - INPUT 8
+Output, 57, 57 - TPCI VGC MONITOR
+Output, 58, 58 - TPCI GO MONITOR
+Output, 59, 59 - TPCI TCG MONITOR
+Output, 60, 60 - 
+Output, 61, 61 - 
+Output, 62, 62 - 
+Output, 63, 63 - 
+Output, 64, 64 - 
+Output, 65, 65 - 
+Output, 66, 66 - 
+Output, 67, 67 - 
+Output, 68, 68 - 
+Output, 69, 69 - 
+Output, 70, 70 - 
+Output, 71, 71 - 
+Output, 72, 72 - 
+Output, 73, 73 - 
+Output, 74, 74 - 
+Output, 75, 75 - 
+Output, 76, 76 - 
+Output, 77, 77 - 
+Output, 78, 78 - 
+Output, 79, 79 - 
+Output, 80, 80 - 
+Output, 81, 81 - 
+Output, 82, 82 - 
+Output, 83, 83 - 
+Output, 84, 84 - 
+Output, 85, 85 - 
+Output, 86, 86 - 
+Output, 87, 87 - 
+Output, 88, 88 - 
+Output, 89, 89 - 
+Output, 90, 90 - 
+Output, 91, 91 - 
+Output, 92, 92 - 
+Output, 93, 93 - 
+Output, 94, 94 - 
+Output, 95, 95 - 
+Output, 96, 96 - 
+Output, 97, 97 - 
+Output, 98, 98 - 
+Output, 99, 99 - 
+Output, 100, 100 - 
+Output, 101, 101 - 
+Output, 102, 102 - 
+Output, 103, 103 - 
+Output, 104, 104 - 
+Output, 105, 105 - 
+Output, 106, 106 - 
+Output, 107, 107 - 
+Output, 108, 108 - 
+Output, 109, 109 - 
+Output, 110, 110 - 
+Output, 111, 111 - ENG FS4 - SDI INPUT 1
+Output, 112, 112 - ENG FS4 - SDI INPUT 2
+Output, 113, 113 - ENG FS4 - SDI INPUT 3
+Output, 114, 114 - ENG FS4 - SDI INPUT 4
+Output, 115, 115 - TCG PRIMARY RECORDER
+Output, 116, 116 - TCG BACKUP RECORDER
+Output, 117, 117 - VG PRIMARY RECORDER
+Output, 118, 118 - VG BACKUP RECORDER
+Output, 119, 119 - GO PRIMARY RECORDER
+Output, 120, 120 - GO BACKUP RECORDER

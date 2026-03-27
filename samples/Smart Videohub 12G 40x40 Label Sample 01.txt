@@ -1,0 +1,80 @@
+Input, 1,01 - GO ATEM MV 1
+Input, 2,02 - GO ATEM MV 2
+Input, 3,03 - GO ATEM MV 3
+Input, 4,04 - GO ATEM MV 4
+Input, 5,05 - GO STAGE PHONE 1
+Input, 6,06 - GO STAGE PHONE 2
+Input, 7,07 - GO MITTI KEY
+Input, 8,08 - GO MITTI FILL
+Input, 9,09 - GO PGM W/AUDIO
+Input, 10,10 - GO UNIT MANAGER ROUTABLE FEED
+Input, 11,11 - GO XP PVW
+Input, 12,12 - 
+Input, 13,13 - GO GAME MIX
+Input, 14,14 - 
+Input, 15,15 - 
+Input, 16,16 - GO REPLAY RED
+Input, 17,17 - GO PJ/LED MIX
+Input, 18,18 - 
+Input, 19,19 - 
+Input, 20,20 - GO CASTER IPAD
+Input, 21,21 - 
+Input, 22,22 - 
+Input, 23,23 - 
+Input, 24,24 - 
+Input, 25,25 - 
+Input, 26,26 - 
+Input, 27,27 - 
+Input, 28,28 - 
+Input, 29,29 - 
+Input, 30,30 - 
+Input, 31,31 - 
+Input, 32,32 - 
+Input, 33,33 - 
+Input, 34,34 - 
+Input, 35,35 - 
+Input, 36,36 - 
+Input, 37,37 - 
+Input, 38,38 - 
+Input, 39,39 - 
+Input, 40,40 - 
+Output, 1,01 - GO ATEM MV 1
+Output, 2,02 - GO ATEM MV 2
+Output, 3,03 - 
+Output, 4,04 - GO ATEM MV 3
+Output, 5,05 - GO STAGE PHONE 1
+Output, 6,06 - GO STAGE PHONE 2
+Output, 7,07 - GO MITTI KEY
+Output, 8,08 - GO MITTI FILL
+Output, 9,09 - GO ATEM MV 4
+Output, 10,10 - GO UNIT MANAGER ROUTABLE FEED
+Output, 11,11 - GO PGM W/AUDIO
+Output, 12,12 - GO ATEM MV 3
+Output, 13,13 - GO GAME MIX
+Output, 14,14 - GO PGM W/AUDIO
+Output, 15,15 - GO GAME MIX
+Output, 16,16 - GO REPLAY RED
+Output, 17,17 - GO ATEM MV 1
+Output, 18,18 - GO PGM W/AUDIO
+Output, 19,19 - GO XP PVW
+Output, 20,20 - GO CASTER IPAD
+Output, 21,21 - 
+Output, 22,22 - 
+Output, 23,23 - GO PJ/LED MIX
+Output, 24,24 - 
+Output, 25,25 - 
+Output, 26,26 - 
+Output, 27,27 - 
+Output, 28,28 - 
+Output, 29,29 - 
+Output, 30,30 - 
+Output, 31,31 - 
+Output, 32,32 - 
+Output, 33,33 - GO ATEM MV 1
+Output, 34,34 - GO ATEM MV 2
+Output, 35,35 - 
+Output, 36,36 - 
+Output, 37,37 - 
+Output, 38,38 - 
+Output, 39,39 - 
+Output, 40,40 - 
